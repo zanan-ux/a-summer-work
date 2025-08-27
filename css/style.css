@@ -1,0 +1,152 @@
+*{
+    margin: 0 0;
+    padding: 0 0;
+}
+body{
+    background-color: antiquewhite;
+    width: 1480px;
+    display: flex;
+    flex-direction: column;
+}
+.head{
+    background-image: url(../img/imgofhead.png);
+    background-position: 50%;
+    border-radius: 50px;
+    width: 100%;
+    margin-top: 30px;
+}
+.headinhead{
+    justify-content: space-around;
+    margin: 0 auto;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+nav{
+    width: 100%;
+}
+.ulinnav{
+    position: sticky;
+    align-items: center;
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+a{
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+    marker-start: none;
+}
+aside{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h2{
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+.miniaside{
+    width: 1480px;
+    display: flex;
+    justify-content: space-around;
+}
+.divofaside{
+    height: 160px;
+    width: 370px;
+    margin-left: 20px;
+    margin-right: 20px;
+    display: flex;
+}
+.partofaside1{
+    width: 350px;
+    color: aliceblue;
+    border-radius: 50px;
+    background-image: url(../img/firstholyoriginal.png);
+}
+p{
+    align-self: center;
+    font-size: 20px;
+    text-align: center;
+}
+.partofaside2{
+    width: 350px;
+    color: rgb(255, 255, 255);
+    border-radius: 50px;
+    background-image: url(../img/holynumbertwobutoriginal.png);
+}
+.partofaside3{
+    border-radius: 50px;
+    background-image: url(../img/notfirstholyoriginalll.png);
+}
+.partofaside4{
+    color: darkred;
+    border-radius: 50px;
+    background-image: url(../img/holynumberfouroriginal.png);
+}
+main{
+    margin-top: 50px;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+}
+main div{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 1100px;
+    height: 200px;
+}
+h3{
+    font-size: 40px;
+}
+.mainpart1{
+    border-radius: 50px;
+    color: white;
+    background-image: url(../img/firstholy.png);
+    background-position: 20%;
+}
+.mainpart2{
+    border-radius: 50px;
+    color: rgb(255, 255, 255);
+    background-image: url(../img/holynumbertwo.png);
+    background-position: 20%;
+}
+h3{
+    margin-bottom: 25px;
+}
+.mainpart3{
+    border-radius: 50px;
+    background-image: url(../img/notfirstholy.png);
+    background-position: 50%;
+}
+.mainpart4{
+    border-radius: 50px;
+    background-image: url(../img/holynumberfour.png.~tmp);
+    background-position: 50%;
+}
+footer{
+    font-size: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+.info{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 1480px;
+}
+.poffooter1{
+    margin-left: 30px;
+}
+.poffooter2{
+    margin-right: 30px;
+}
